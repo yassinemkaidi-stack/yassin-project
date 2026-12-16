@@ -1,0 +1,6 @@
+{
+  "name": "Yassin Projects",
+  "description": "Turning Ideas Into Reality — A personal digital studio focused on web development, software, robotics and creative technology.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
